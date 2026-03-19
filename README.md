@@ -24,7 +24,7 @@ Les hôtels de luxe offrent bien plus qu’un simple hébergement. Ils proposent
 - Des emplacements uniques
 
 Pour approfondir ce sujet, consultez aussi ce guide dédié aux hôtels de prestige :
-👉 https://github.com/tonprofil/hotel-luxe-monde-guide
+👉 https://github.com/Puola/hotel-luxe-monde-guide
 
 ## Villas privées : le luxe en toute intimité
 
